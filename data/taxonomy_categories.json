@@ -1,0 +1,13 @@
+[
+  {"label": "Politics & Government", "hi": "राजनीति और सरकार", "mr": "राजकारण आणि सरकार"},
+  {"label": "Sports", "hi": "खेल", "mr": "क्रीडा"},
+  {"label": "Business & Economy", "hi": "व्यापार और अर्थव्यवस्था", "mr": "व्यवसाय आणि अर्थव्यवस्था"},
+  {"label": "Entertainment", "hi": "मनोरंजन", "mr": "मनोरंजन"},
+  {"label": "Education", "hi": "शिक्षा", "mr": "शिक्षण"},
+  {"label": "Crime & Law", "hi": "अपराध और कानून", "mr": "गुन्हा आणि कायदा"},
+  {"label": "Health", "hi": "स्वास्थ्य", "mr": "आरोग्य"},
+  {"label": "Technology", "hi": "प्रौद्योगिकी", "mr": "तंत्रज्ञान"},
+  {"label": "International", "hi": "अंतरराष्ट्रीय", "mr": "आंतरराष्ट्रीय"},
+  {"label": "Science & Environment", "hi": "विज्ञान और पर्यावरण", "mr": "विज्ञान आणि पर्यावरण"},
+  {"label": "Infrastructure & Urban Development", "hi": "बुनियादी ढांचा और शहरी विकास", "mr": "पायाभूत सुविधा आणि शहरी विकास"}
+]

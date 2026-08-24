@@ -1,0 +1,182 @@
+[
+  {
+    "article_id": "dgp-rajeev-krishna-first-big-message-on-women-safe",
+    "language": "hi",
+    "summary": "<2hi> उत्तर प्रदेश के पुलिस महानिदेशक (DGP) के रूप में पदभार संभालने के बाद IPS राजीव कृष्ण ने प्रदेश की कानून-व्यवस्था, महिला सुरक्षा, साइबर अपराध नियंत्रण और सड़क सुरक्षा को लेकर सरकार की प्राथमिकताओं पर विस्तार से बात की. उन्होंने कहा कि पिछले एक साल में",
+    "model": "IndicBARTSS (base, NOT fine-tuned)"
+  },
+  {
+    "article_id": "iran-launched-toll-collector-ship-in-strait-of-hor",
+    "language": "hi",
+    "summary": "<2hi> अमेरिका के साथ चल रही तनातनी के बीच ईरान ने होर्मुज स्ट्रेट में एक ऐसी चाल चलने की तैयारी कर दी है, जिससे मिडिल-ईस्ट में एक बार फिर युद्ध की चिंगारी भड़क सकती है. खबर है कि ईरान ने स्ट्रेट ऑफ होर्",
+    "model": "IndicBARTSS (base, NOT fine-tuned)"
+  },
+  {
+    "article_id": "ai-in-war-iran-using-chatbots-for-cyber-and-malwar",
+    "language": "hi",
+    "summary": "<2hi> AI In War: अमेरिका और ईरान के बीच युद्धविराम बढ़ाने के लिए जारी बातचीत को लेकर अनिश्चितता की स्थिति बनी हुई है. इसी बीच एक नई जानकारी आई है, जिसके मुताबिक, अमेरिका और इजरायल पर साइबर अटैक करने के लिए ईरान एआई टूल्स को यूज",
+    "model": "IndicBARTSS (base, NOT fine-tuned)"
+  },
+  {
+    "article_id": "middle-east-war-resume-us-bombed-two-iranian-islan",
+    "language": "hi",
+    "summary": "<2hi> अमेरिका और ईरान की डील पर बातचीत के बीच एक बार फिर युद्ध शुरू होने की आशंका जताई जा रही है. दरअसल अमेरिका ने ईरान के दो द्वीपों गोरुक और केशम में स्थित रडार और ड्रोन कंट्रोल साइट्स पर हमला किया था, जिसकी पुष्टि खुद",
+    "model": "IndicBARTSS (base, NOT fine-tuned)"
+  },
+  {
+    "article_id": "adhik-maas-shivratri-2026-significance-parthiv-shi",
+    "language": "hi",
+    "summary": "<2hi> Adhik Maas Shivratri 2026: एक दुर्लभ आध्यात्मिक अवसर..... क्या आप जानते हैं कि 13 जून 2026 को आने वाली यह शिवरात्रि सामान्य दिनों से हजार गुना अधिक फलदायी क्यों है? पूरे 3 साल के लंबे इंतजार के बाद इस बार 'अधिक",
+    "model": "IndicBARTSS (base, NOT fine-tuned)"
+  },
+  {
+    "article_id": "dgp-rajeev-krishna-first-big-message-on-women-safe",
+    "language": "hi",
+    "summary": "<2hi> उत्तर प्रदेश में महिला सुरक्षा को लेकर सरकार की प्राथमिकताओं पर विस्तार से चर्चा</s>",
+    "model": "IndicBART-XLSum (fine-tuned)"
+  },
+  {
+    "article_id": "iran-launched-toll-collector-ship-in-strait-of-hor",
+    "language": "hi",
+    "summary": "<2hi> होर्मुज स्ट्रेट: ईरान ने स्ट्रेट ऑफ होर्मुज में टैक्स वसूलने की तैयारी की</s>",
+    "model": "IndicBART-XLSum (fine-tuned)"
+  },
+  {
+    "article_id": "ai-in-war-iran-using-chatbots-for-cyber-and-malwar",
+    "language": "hi",
+    "summary": "<2hi> अमेरिका और इजरायल पर साइबर अटैक करने के लिए ईरान एआई टूल्स का इस्तेमाल कर रहा है</s>",
+    "model": "IndicBART-XLSum (fine-tuned)"
+  },
+  {
+    "article_id": "middle-east-war-resume-us-bombed-two-iranian-islan",
+    "language": "hi",
+    "summary": "<2hi> ईरान ने ईरान के दो द्वीपों गोरुक और क़ेशम द्वीपों पर हमले किए</s>",
+    "model": "IndicBART-XLSum (fine-tuned)"
+  },
+  {
+    "article_id": "adhik-maas-shivratri-2026-significance-parthiv-shi",
+    "language": "hi",
+    "summary": "<2hi> शिवरात्रि: कुंडली के सबसे भयंकर 'विष दोष' और चंद्रमा की साढ़ेसाती से परेशान हैं आप</s>",
+    "model": "IndicBART-XLSum (fine-tuned)"
+  },
+  {
+    "article_id": "dgp-rajeev-krishna-first-big-message-on-women-safe",
+    "language": "hi",
+    "summary": "<2hi> महिला सुरक्षा, महिला सुरक्षा, महिला सुरक्षा, साइबर अपराध नियंत्रण और सड़क सुरक्षा पर चर्चा</s>",
+    "model": "MultiIndicHeadlineGeneration (fine-tuned)"
+  },
+  {
+    "article_id": "iran-launched-toll-collector-ship-in-strait-of-hor",
+    "language": "hi",
+    "summary": "<2hi> ईरान ने होर्मुज स्ट्रेट में टैक्स वसूलने के लिए जहाज लॉन्च किया</s>",
+    "model": "MultiIndicHeadlineGeneration (fine-tuned)"
+  },
+  {
+    "article_id": "ai-in-war-iran-using-chatbots-for-cyber-and-malwar",
+    "language": "hi",
+    "summary": "<2hi> अमेरिका और इजरायल पर साइबर अटैक के लिए ईरान कर रहा एआई टूल्स का इस्तेमाल</s>",
+    "model": "MultiIndicHeadlineGeneration (fine-tuned)"
+  },
+  {
+    "article_id": "middle-east-war-resume-us-bombed-two-iranian-islan",
+    "language": "hi",
+    "summary": "<2hi> अमेरिका और ईरान के बीच फिर युद्ध शुरू होने की आशंका, ईरानी एयरबेस को बनाया निशाना</s>",
+    "model": "MultiIndicHeadlineGeneration (fine-tuned)"
+  },
+  {
+    "article_id": "adhik-maas-shivratri-2026-significance-parthiv-shi",
+    "language": "hi",
+    "summary": "<2hi> क्या आप जानते हैं कि 13 जून की शिवरात्रि में क्या है खास?</s>",
+    "model": "MultiIndicHeadlineGeneration (fine-tuned)"
+  },
+  {
+    "article_id": "dgp-rajeev-krishna-first-big-message-on-women-safe",
+    "language": "hi",
+    "summary": "<2hi> DGP राजीव कृष्ण ने कहा, साइबर अपराधों पर लगाम लगाना है सबसे बड़ी प्राथमिकता</s>",
+    "model": "MultiIndicSentenceSummarization (fine-tuned)"
+  },
+  {
+    "article_id": "iran-launched-toll-collector-ship-in-strait-of-hor",
+    "language": "hi",
+    "summary": "<2hi> युद्ध की चिंगारी के बीच ईरान ने जहाज को लॉन्च किया, जानें क्या है पूरा मामला</s>",
+    "model": "MultiIndicSentenceSummarization (fine-tuned)"
+  },
+  {
+    "article_id": "ai-in-war-iran-using-chatbots-for-cyber-and-malwar",
+    "language": "hi",
+    "summary": "<2hi> साइबर अटैक के लिए एआई टूल्स का यूज कर रहा है ईरान</s>",
+    "model": "MultiIndicSentenceSummarization (fine-tuned)"
+  },
+  {
+    "article_id": "middle-east-war-resume-us-bombed-two-iranian-islan",
+    "language": "hi",
+    "summary": "<2hi> अमेरिका और ईरान की डील पर बातचीत के बीच एक बार फिर युद्ध शुरू होने की आशंका</s>",
+    "model": "MultiIndicSentenceSummarization (fine-tuned)"
+  },
+  {
+    "article_id": "adhik-maas-shivratri-2026-significance-parthiv-shi",
+    "language": "hi",
+    "summary": "<2hi> शिव-पार्वती जी की कृपा बरसने वाली है महासंयोग</s>",
+    "model": "MultiIndicSentenceSummarization (fine-tuned)"
+  },
+  {
+    "article_id": "dgp-rajeev-krishna-first-big-message-on-women-safe",
+    "language": "hi",
+    "summary": "<extra_id_0> कृष्ण ने कहा कि महिला सुरक्षा",
+    "model": "mT5-small (base, NOT fine-tuned)"
+  },
+  {
+    "article_id": "iran-launched-toll-collector-ship-in-strait-of-hor",
+    "language": "hi",
+    "summary": "<extra_id_0> कलेक्टर जहाज का नाम 'IRGC टोल कलेक्ट' है.",
+    "model": "mT5-small (base, NOT fine-tuned)"
+  },
+  {
+    "article_id": "ai-in-war-iran-using-chatbots-for-cyber-and-malwar",
+    "language": "hi",
+    "summary": "<extra_id_0> कर रहे हैं टारगेट",
+    "model": "mT5-small (base, NOT fine-tuned)"
+  },
+  {
+    "article_id": "middle-east-war-resume-us-bombed-two-iranian-islan",
+    "language": "hi",
+    "summary": "<extra_id_0> में हमला किया गया.",
+    "model": "mT5-small (base, NOT fine-tuned)"
+  },
+  {
+    "article_id": "adhik-maas-shivratri-2026-significance-parthiv-shi",
+    "language": "hi",
+    "summary": "<extra_id_0> करने वाली विशेष शिवरात्रि है.",
+    "model": "mT5-small (base, NOT fine-tuned)"
+  },
+  {
+    "article_id": "dgp-rajeev-krishna-first-big-message-on-women-safe",
+    "language": "hi",
+    "summary": "उत्तर प्रदेश के पुलिस महानिदेशक राजीव कृष्ण ने कहा है कि पिछले एक साल में मुख्यमंत्री की प्राथमिकताओं पर कई महत्वपूर्ण कदम उठाए गए हैं.",
+    "model": "mT5-XLSum bonus (fine-tuned)"
+  },
+  {
+    "article_id": "iran-launched-toll-collector-ship-in-strait-of-hor",
+    "language": "hi",
+    "summary": "मिडिल-ईस्ट के होर्मुज स्ट्रेट में एक बार फिर युद्ध की चिंगारी भड़क सकती है.",
+    "model": "mT5-XLSum bonus (fine-tuned)"
+  },
+  {
+    "article_id": "ai-in-war-iran-using-chatbots-for-cyber-and-malwar",
+    "language": "hi",
+    "summary": "अमेरिका और ईरान के बीच जारी बातचीत को लेकर अनिश्चितता की स्थिति बनी हुई है.",
+    "model": "mT5-XLSum bonus (fine-tuned)"
+  },
+  {
+    "article_id": "middle-east-war-resume-us-bombed-two-iranian-islan",
+    "language": "hi",
+    "summary": "अमेरिका और ईरान के बीच एक बार फिर युद्ध शुरू होने की आशंका जताई जा रही है.",
+    "model": "mT5-XLSum bonus (fine-tuned)"
+  },
+  {
+    "article_id": "adhik-maas-shivratri-2026-significance-parthiv-shi",
+    "language": "hi",
+    "summary": "'अधिक मास' यानी विशेष शिवरात्रि 2026 के लिए एक दुर्लभ आध्यात्मिक अवसर है.",
+    "model": "mT5-XLSum bonus (fine-tuned)"
+  }
+]

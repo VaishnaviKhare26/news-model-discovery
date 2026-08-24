@@ -1,0 +1,317 @@
+[
+  {
+    "article_id": "dgp-rajeev-krishna-first-big-message-on-women-safe",
+    "language": "hi",
+    "model": "MuRIL",
+    "top_category": "Infrastructure & Urban Development",
+    "top_score": 0.9891,
+    "top_3": [
+      [
+        "Infrastructure & Urban Development",
+        0.9891
+      ],
+      [
+        "Politics & Government",
+        0.9889
+      ],
+      [
+        "Crime & Law",
+        0.9888
+      ]
+    ]
+  },
+  {
+    "article_id": "iran-launched-toll-collector-ship-in-strait-of-hor",
+    "language": "hi",
+    "model": "MuRIL",
+    "top_category": "Politics & Government",
+    "top_score": 0.9891,
+    "top_3": [
+      [
+        "Politics & Government",
+        0.9891
+      ],
+      [
+        "Crime & Law",
+        0.989
+      ],
+      [
+        "Business & Economy",
+        0.9888
+      ]
+    ]
+  },
+  {
+    "article_id": "ai-in-war-iran-using-chatbots-for-cyber-and-malwar",
+    "language": "hi",
+    "model": "MuRIL",
+    "top_category": "Politics & Government",
+    "top_score": 0.9884,
+    "top_3": [
+      [
+        "Politics & Government",
+        0.9884
+      ],
+      [
+        "Crime & Law",
+        0.9883
+      ],
+      [
+        "Infrastructure & Urban Development",
+        0.9881
+      ]
+    ]
+  },
+  {
+    "article_id": "middle-east-war-resume-us-bombed-two-iranian-islan",
+    "language": "hi",
+    "model": "MuRIL",
+    "top_category": "Politics & Government",
+    "top_score": 0.9902,
+    "top_3": [
+      [
+        "Politics & Government",
+        0.9902
+      ],
+      [
+        "Crime & Law",
+        0.9901
+      ],
+      [
+        "Business & Economy",
+        0.99
+      ]
+    ]
+  },
+  {
+    "article_id": "adhik-maas-shivratri-2026-significance-parthiv-shi",
+    "language": "hi",
+    "model": "MuRIL",
+    "top_category": "Politics & Government",
+    "top_score": 0.9903,
+    "top_3": [
+      [
+        "Politics & Government",
+        0.9903
+      ],
+      [
+        "Crime & Law",
+        0.9901
+      ],
+      [
+        "Business & Economy",
+        0.9899
+      ]
+    ]
+  },
+  {
+    "article_id": "dgp-rajeev-krishna-first-big-message-on-women-safe",
+    "language": "hi",
+    "model": "IndicBERTv2",
+    "top_category": "Infrastructure & Urban Development",
+    "top_score": 0.7476,
+    "top_3": [
+      [
+        "Infrastructure & Urban Development",
+        0.7476
+      ],
+      [
+        "Crime & Law",
+        0.7313
+      ],
+      [
+        "Politics & Government",
+        0.7306
+      ]
+    ]
+  },
+  {
+    "article_id": "iran-launched-toll-collector-ship-in-strait-of-hor",
+    "language": "hi",
+    "model": "IndicBERTv2",
+    "top_category": "Politics & Government",
+    "top_score": 0.7925,
+    "top_3": [
+      [
+        "Politics & Government",
+        0.7925
+      ],
+      [
+        "Business & Economy",
+        0.7898
+      ],
+      [
+        "Science & Environment",
+        0.7842
+      ]
+    ]
+  },
+  {
+    "article_id": "ai-in-war-iran-using-chatbots-for-cyber-and-malwar",
+    "language": "hi",
+    "model": "IndicBERTv2",
+    "top_category": "Politics & Government",
+    "top_score": 0.7771,
+    "top_3": [
+      [
+        "Politics & Government",
+        0.7771
+      ],
+      [
+        "Business & Economy",
+        0.7722
+      ],
+      [
+        "Infrastructure & Urban Development",
+        0.7706
+      ]
+    ]
+  },
+  {
+    "article_id": "middle-east-war-resume-us-bombed-two-iranian-islan",
+    "language": "hi",
+    "model": "IndicBERTv2",
+    "top_category": "Business & Economy",
+    "top_score": 0.8,
+    "top_3": [
+      [
+        "Business & Economy",
+        0.8
+      ],
+      [
+        "Politics & Government",
+        0.7952
+      ],
+      [
+        "Science & Environment",
+        0.7913
+      ]
+    ]
+  },
+  {
+    "article_id": "adhik-maas-shivratri-2026-significance-parthiv-shi",
+    "language": "hi",
+    "model": "IndicBERTv2",
+    "top_category": "Science & Environment",
+    "top_score": 0.7788,
+    "top_3": [
+      [
+        "Science & Environment",
+        0.7788
+      ],
+      [
+        "Politics & Government",
+        0.775
+      ],
+      [
+        "Business & Economy",
+        0.7694
+      ]
+    ]
+  },
+  {
+    "article_id": "dgp-rajeev-krishna-first-big-message-on-women-safe",
+    "language": "hi",
+    "model": "L3Cube-hindi-bert-v2",
+    "top_category": "International",
+    "top_score": 0.971,
+    "top_3": [
+      [
+        "International",
+        0.971
+      ],
+      [
+        "Health",
+        0.9709
+      ],
+      [
+        "Education",
+        0.9706
+      ]
+    ]
+  },
+  {
+    "article_id": "iran-launched-toll-collector-ship-in-strait-of-hor",
+    "language": "hi",
+    "model": "L3Cube-hindi-bert-v2",
+    "top_category": "International",
+    "top_score": 0.973,
+    "top_3": [
+      [
+        "International",
+        0.973
+      ],
+      [
+        "Sports",
+        0.9726
+      ],
+      [
+        "Health",
+        0.9712
+      ]
+    ]
+  },
+  {
+    "article_id": "ai-in-war-iran-using-chatbots-for-cyber-and-malwar",
+    "language": "hi",
+    "model": "L3Cube-hindi-bert-v2",
+    "top_category": "Sports",
+    "top_score": 0.9673,
+    "top_3": [
+      [
+        "Sports",
+        0.9673
+      ],
+      [
+        "International",
+        0.9671
+      ],
+      [
+        "Health",
+        0.9658
+      ]
+    ]
+  },
+  {
+    "article_id": "middle-east-war-resume-us-bombed-two-iranian-islan",
+    "language": "hi",
+    "model": "L3Cube-hindi-bert-v2",
+    "top_category": "Sports",
+    "top_score": 0.9715,
+    "top_3": [
+      [
+        "Sports",
+        0.9715
+      ],
+      [
+        "International",
+        0.9714
+      ],
+      [
+        "Health",
+        0.9708
+      ]
+    ]
+  },
+  {
+    "article_id": "adhik-maas-shivratri-2026-significance-parthiv-shi",
+    "language": "hi",
+    "model": "L3Cube-hindi-bert-v2",
+    "top_category": "International",
+    "top_score": 0.9723,
+    "top_3": [
+      [
+        "International",
+        0.9723
+      ],
+      [
+        "Health",
+        0.9717
+      ],
+      [
+        "Sports",
+        0.9717
+      ]
+    ]
+  }
+]
